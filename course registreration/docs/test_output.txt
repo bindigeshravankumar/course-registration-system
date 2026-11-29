@@ -1,0 +1,35 @@
+1. Add
+  [PASS] two students stored
+  [PASS] ID cleaned to capitals
+  [PASS] duplicate student rejected
+  [PASS] duplicate course rejected
+  [PASS] bad student ID rejected
+  [PASS] bad course ID rejected
+  [PASS] empty name rejected
+  [PASS] credits 0 rejected
+  [PASS] credits text rejected
+2. Register and drop
+  [PASS] multiple courses
+  [PASS] total credits
+  [PASS] students per course
+  [PASS] duplicate registration rejected
+  [PASS] unknown student rejected
+  [PASS] unknown course rejected
+  [PASS] course dropped
+  [PASS] drop of unregistered course rejected
+3. Search
+  [PASS] student by part of name
+  [PASS] student by ID
+  [PASS] course by part of name
+  [PASS] no match gives empty list
+4. Files
+  [PASS] students survive restart
+  [PASS] commas and quotes survive
+  [PASS] registrations survive restart
+  [PASS] no warning for good files
+  [PASS] good rows still load
+  [PASS] warning shown
+  [PASS] backup created
+  [PASS] first run adds samples
+
+Result: 29 passed, 0 failed
